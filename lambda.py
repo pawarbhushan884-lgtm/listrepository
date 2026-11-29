@@ -16,3 +16,5 @@ multiply=lambda *args:reduce(lambda x,y:x*y,args)
 print(multiply(10,2))
 print(multiply(10,20,30))
 print(multiply(10,20,30,40))
+
+
